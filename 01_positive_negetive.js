@@ -1,0 +1,8 @@
+let num = Number(prompt("Enter Number : "));
+
+if(num>0){
+    console.log("positive");
+}
+else{
+    console.log("negetive");
+}
